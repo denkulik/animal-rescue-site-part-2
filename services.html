@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="interest-store.js" defer></script>
+  <script src="interest-planner.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+    <p class="brand"><a href="index.html">Twin Cities <span>Animal Rescue</span></a></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" aria-current="page">Adoption and volunteering</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="content">
+    <h1>Our Services</h1>
+    <div class="card-row">
+    <section class="feature-card" aria-labelledby="interest-planner-title">
+      <h2 id="interest-planner-title">Find your next step</h2>
+      <p>Choose how you would like to help Twin Cities Animal Rescue.</p>
+      <label for="rescue-interest">I’m interested in</label>
+      <select id="rescue-interest" aria-describedby="interest-result">
+        <option value="">Choose an option</option>
+        <option value="adoption">Adopting</option>
+        <option value="foster">Fostering</option>
+        <option value="volunteer">Volunteering</option>
+      </select>
+      <p id="interest-result" role="status">Choose an interest to plan your next step.</p>
+      <a href="contact.html">Open the interest form</a>
+    </section>
+    <section class="feature-card">
+      <h2>Adoption Process</h2>
+      <img src="rescue-pet_c.webp" width="300" loading="lazy"
+        alt="A brown guinea pig with a white stripe on its nose.">
+      <ol>
+        <li>Contact us about available pets.</li>
+        <li>Complete an adoption application.</li>
+        <li>Meet the animal and discuss its care needs.</li>
+      </ol>
+      <figure>
+        <img src="rescue-pet-spotlight_c.webp" width="300" loading="lazy"
+          alt="A brown tabby cat with yellow-green eyes.">
+        <figcaption>Pet spotlight: Meet our featured tabby cat.</figcaption>
+      </figure>
+    </section>
+    <section>
+      <h2>Foster Program</h2>
+      <p>Provide a temporary home while an animal waits for adoption.</p>
+    </section>
+    <section>
+      <h2>Volunteer Opportunities</h2>
+      <img src="rescue-volunteer_c.webp" width="300" loading="lazy"
+        alt="A volunteer gently holds a golden-colored dog's paw.">
+      <p>Help with animal care, transportation, or adoption events.</p>
+      <p><a href="contact.html">Volunteer or foster inquiry</a></p>
+    </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>Twin Cities Animal Rescue</p>
+  </footer>
+</body>
+</html>

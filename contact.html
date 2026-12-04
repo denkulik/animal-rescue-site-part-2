@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+    <p class="brand"><a href="index.html">Twin Cities <span>Animal Rescue</span></a></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Adoption and volunteering</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact us</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+  <main id="content">
+    <h1>Contact Twin Cities Animal Rescue</h1>
+    <div class="card-row contact-layout">
+    <section>
+      <h2>Service Area and Office Hours</h2>
+      <p>Serving Minneapolis, St. Paul, and nearby communities.</p>
+      <p>Sample office hours: Monday-Friday, 9 AM-5 PM.</p>
+    </section>
+    <section class="form-card">
+      <h2>Volunteer or Foster Interest Form</h2>
+      <p>Fields marked required must be completed. This is a demo form. Use sample information only; no message will be sent.</p>
+      <form action="contact.html" method="get">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <p><label for="name">Full name (required)</label>
+            <input id="name" name="name" type="text" autocomplete="name" required></p>
+          <p><label for="email">Email (required)</label>
+            <input id="email" name="email" type="email" autocomplete="email" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Your Interests and Experience</legend>
+          <p><label for="interest">Interest type (required)</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose an option</option>
+              <option value="volunteer">Volunteer</option>
+              <option value="foster">Foster</option>
+              <option value="adoption">Adoption information</option>
+            </select></p>
+          <p><label for="availability">Availability (required)</label>
+            <input id="availability" name="availability" required></p>
+          <p><label for="experience">Experience with pets</label>
+            <textarea id="experience" name="experience"></textarea></p>
+          <p><label for="message">Short message (required)</label>
+            <textarea id="message" name="message" required
+              maxlength="500"></textarea></p>
+        </fieldset>
+        <button type="submit">Check interest form</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+    </div>
+  </main>
+  <script src="interest-store.js" defer></script>
+  <script src="contact-demo.js" defer></script>
+  <footer class="site-footer">
+    <p>Twin Cities Animal Rescue</p>
+  </footer>
+</body>
+</html>
